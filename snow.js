@@ -42,7 +42,7 @@
     const flakes = Array.from({ length: snowCount }, () => ({
       x: random(0, width),
       y: random(0, height),
-      radius: random(0.5, 3),
+      radius: random(1.5, 4.5),
       speed: random(1, 3),
       wind: random(-0.5, 1.5),
       symbol: symbols[Math.floor(Math.random() * symbols.length)]
@@ -66,7 +66,7 @@
         flake.x += flake.wind;
 
         if (flake.y > height) {
-          flake.y = -5;
+          flake.y = -10;
           flake.x = random(0, width);
         }
         if (flake.x > width) flake.x = 0;
