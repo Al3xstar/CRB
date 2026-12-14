@@ -3,7 +3,7 @@
 
     const BTN_ID = "partner-neon-double-orbit-btn";
     const STYLE_ID = "partner-neon-double-orbit-style"; 
-    const LINK = "https://ceriavpn.online/vipcrb";
+    const LINK = "https://ceriavpn.online/vippresence-crb";
     const LOGO = "https://www.image2url.com/r2/default/images/1788582431392-260ce071-dbae-4a87-bc3f-ed94bb08493c.gif";
 
     const RIGHT = 15;
