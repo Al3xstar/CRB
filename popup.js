@@ -9,6 +9,9 @@ function mount(){
   var IMAGES=[
     'https://www.image2url.com/r2/default/images/1797026632185-1c6bd173-dc84-4ef8-bf1f-c6f6e831224c.png'
   ];
+  var IMAGES=[
+    'https://www.image2url.com/r2/default/files/1797681481692-da1531ca-0763-46f9-8e07-436935af0f88.png'
+  ];
   var root=document.createElement('div');
   root.id='ceriabet-popup-root';
   var style=document.createElement('style');
