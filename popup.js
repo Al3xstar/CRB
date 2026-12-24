@@ -7,7 +7,8 @@ function mount(){
   var DELAY_KEY='ceriabet_popup_delay_1h';
   var DELAY_MS=3600000;
   var IMAGES=[
-    'https://www.image2url.com/r2/default/files/1798086233306-b425b298-095e-40dc-b20c-d54c2044bb1f.png'
+    'https://www.image2url.com/r2/default/files/1798086233306-b425b298-095e-40dc-b20c-d54c2044bb1f.png',
+    'https://www.image2url.com/r2/default/files/1797681481692-da1531ca-0763-46f9-8e07-436935af0f88.png'
   ];
   var root=document.createElement('div');
   root.id='ceriabet-popup-root';
